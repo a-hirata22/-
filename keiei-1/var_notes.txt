@@ -1,0 +1,60 @@
+-------sample_4.csv内の変数-------
+
+会社（company）
+年（year）
+営業利益(operating_profit)
+売上高(sales)
+経常利益(ordinary_income)
+純利益(net_income)
+総資産(total_assets)
+自己資本(equity)
+負債(liabilities)
+
+-------sample_4_app.pyで計算した変数-------
+
+売上高営業利益率(operating_profit_margin)
+売上高純利益率（net_profit_margin）
+ROA（純資産利益率）（roa）
+ROE（自己資本利益率）（roe）
+自己資本比率（equity_ratio）
+負債比率（debt_to_equity）
+総資産回転率（asset_turnover）
+
+
+<収益性分析>
+
+　◎売上高営業利益率・・・会社の本業の稼ぐ力
+　売上高営業利益率(operating_profit_margin) = 営業利益(operating_profit)÷売上高(sales) * 100
+
+　◎売上高純利益率・・・売上高に対して最終的にどれだけ利益が残ったか
+　売上高純利益率（net_profit_margin） = 純利益（net_income） / 売上高（sales） * 100
+
+　◎ROA（純資産利益率・・・総資産をどれだけ効率的に使って利益を生んでいるか
+　ROA（純資産利益率）（roa） = 経常利益（ordinary_income） / 純資産（total_assets） * 100
+　
+　◎ROE（自己資本利益率・・・株主の出資に対してどれだけ利益を上げているか
+　ROE（自己資本利益率）（roe） = 純利益（net_income） / 自己資本（equity） * 100
+
+
+<安全性分析>
+
+　◎自己資本比率・・・会社の資産のうちどれくらいが自己資本で賄われているか（健全性の指標）
+　自己資本比率（equity_ratio） = 自己資本（equity） / 純資産（total_assets） * 100
+
+　◎負債比率・・・自己資本に対する負債の割合（高いと借金依存度が高い）
+　負債比率（debt_to_equity） = 負債（liabilities） / 自己資本（equity） * 100
+
+
+<効率性分析>
+
+　◎純資産回転率・・・資産を使ってどれくらい効率的に売上を出しているか、単位：回
+　総資産回転率（asset_turnover） = 売上高（sales） / 純資産（total_assets）
+
+------sdample_7.csvの変数------------
+
+売上高（sales）
+株（stosk）
+利益（profit）
+1年後の利益（profit（+1））
+
+-------------------------------------
